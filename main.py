@@ -3,7 +3,10 @@
 
 import os
 
-ENTRY = "Per the two drops left at 9:04: the pot is technically not empty, so brewing is technically not your job. Brew fresh anyway — or both drops testify."
+ENTRY = (
+    "Per the two drops left at 9:04: the pot is technically not empty, so brewing is technically not your job. "
+    "Brew fresh anyway — or both drops testify."
+)
 
 
 def main() -> None:
